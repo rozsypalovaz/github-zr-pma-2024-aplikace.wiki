@@ -14,3 +14,20 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 2. Programovací jazyky: Kotlin a Java
 3. Správa dat: Firebase Realtime Database
 4. Verzovací systém: GitHub a GitHub Desktop: Projekt byl spravován pomocí platformy GitHub, přičemž byl používán i nástroj GitHub Desktop
+
+
+
+***
+
+# Popis aplikace
+
+## Funkcionality
+
+* Seznam výzev: Uživatelé mají přístup k přehlednému seznamu sportovních výzev.
+
+* Detail úkolu: Každá výzva obsahuje podrobný popis, pravidla splnění a bodové ohodnocení.
+
+* Nahrávání důkazů: Uživatelé mohou nahrát fotografie nebo videa jako důkaz o splnění úkolu.
+
+* Vytváření vlastních výzev: Uživatelé mohou tvořit a spravovat vlastní výzvy, včetně nastavení pravidel a bodového systému.
+
