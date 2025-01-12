@@ -62,9 +62,10 @@ Návrh vybraných stránek:
 ![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
 
 
-Logo:
+# Závěr
 
-![image](https://github.com/user-attachments/assets/06232d9e-cb96-4edb-8562-2b48c48b21ab)
+Aplikace Sportovní challenge nabízí interaktivní způsob motivace ke sportu prostřednictvím výzev. Umožňuje nejen plnit úkoly, ale také vytvářet nové výzvy a sdílet je s ostatními uživateli.
+
 
 
 
