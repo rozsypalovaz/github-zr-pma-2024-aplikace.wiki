@@ -61,7 +61,9 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 Návrh vybraných stránek:
 ![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
 
+
 Logo:
+
 ![image](https://github.com/user-attachments/assets/06232d9e-cb96-4edb-8562-2b48c48b21ab)
 
 
