@@ -34,7 +34,7 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 
 ## Aktivity
 
-*** MainActivity.kt**: Hlavní obrazovka aplikace s rozcestníkem.
+* ** MainActivity.kt**: Hlavní obrazovka aplikace s rozcestníkem.
 
 * **LoginActivity.java**: Umožňuje uživatelům přihlášení pomocí e-mailu a hesla. Obsahuje pole pro zadání přihlašovacích údajů a tlačítko pro potvrzení.
 
