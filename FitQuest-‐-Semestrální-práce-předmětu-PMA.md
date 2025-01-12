@@ -65,6 +65,8 @@ Před zahájením tvorby byla vizuální podoba konceptu zpracována pro lepší
 Návrh vybraných stránek:
 ![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
 
+> ahoj
+
 
 # Závěr
 
