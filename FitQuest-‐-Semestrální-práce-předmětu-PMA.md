@@ -14,6 +14,12 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 
 # Popis aplikace
 
+## Vizuální stránka
+
+Před zahájením tvorby byla vizuální podoba konceptu zpracována pro lepší představu finální aplikace. Bylo vytvořeno logo, které odráží sportovní téma aplikace. Použité barevné schéma se zaměřuje především na modrou (#5271ff) a světle fialovou (#dfe5ff)
+
+Návrh vybraných stránek:
+![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
 
 ## Funkcionality
 
@@ -57,20 +63,19 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 * **Dukazy.kt**: Zpracování důkazů o splnění úkolů.
 
 
+# Vybrané obrazovky aplikace
+![White and Maroon Simple and Professional Photo-centric Home Interior Design Guide Listing Presentation (1)](https://github.com/user-attachments/assets/8732610a-07dc-45f1-b7e2-52fdd47edfb3)
 
-## Vizuální stránka
-
-Před zahájením tvorby byla vizuální podoba konceptu zpracována pro lepší představu finální aplikace. Bylo vytvořeno logo, které odráží sportovní téma aplikace. Použité barevné schéma se zaměřuje především na modrou (#5271ff) a světle fialovou (#dfe5ff)
-
-Návrh vybraných stránek:
-![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
-
-> ahoj
 
 
 # Závěr
 
 Aplikace Sportovní challenge nabízí interaktivní způsob motivace ke sportu prostřednictvím výzev. Umožňuje nejen plnit úkoly, ale také vytvářet nové výzvy a sdílet je s ostatními uživateli.
+
+
+
+
+
 
 
 
