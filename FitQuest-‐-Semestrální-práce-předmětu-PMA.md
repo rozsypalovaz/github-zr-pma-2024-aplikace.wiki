@@ -29,6 +29,37 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 1. Vývojové prostředí: Android Studio
 2. Programovací jazyky: Kotlin a Java
 3. Správa dat: Firebase Realtime Database
-4. Verzovací systém: GitHub a GitHub Desktop: Projekt byl spravován pomocí platformy GitHub, přičemž byl používán i nástroj GitHub Desktop
+4. Verzovací systém: GitHub a GitHub Desktop: Projekt byl spravován pomocí platformy GitHub, přičemž byl používán i nástroj GitHub Desktop.
+
+
+## Aktivity
+
+*** MainActivity.kt**: Hlavní obrazovka aplikace s rozcestníkem.
+
+* **LoginActivity.java**: Umožňuje uživatelům přihlášení pomocí e-mailu a hesla. Obsahuje pole pro zadání přihlašovacích údajů a tlačítko pro potvrzení.
+
+* **SignupActivity.java**: Registrace nových uživatelů. Uživatelé vyplní formulář s uživatelským jménem, e-mailem a heslem.
+
+* **VytvoritUkol.kt**: Spravuje vytvoření nové výzvy. Uživatel zadává název, kategorii, pravidla a bodové ohodnocení.
+
+* **MujUcet.kt**: Zpracovává stránku uživatele. Pokud není přihlášen odkazuje na přihlášení nebo registraci.
+
+* **HelperClass.java**: Obsahuje metody a funkce používané v různých částech aplikace pro usnadnění opakujících se operací.
+
+* **LoginActivity.java** a SignupActivity.java: Aktivity pro přihlášení a registraci.
+
+* **Ukoly.kt** a VytvoritUkol.kt: Správa existujících úkolů a vytváření nových.
+
+* **Dukazy.kt**: Zpracování důkazů o splnění úkolů.
+
+
+
+## Vizuální stránka:
+
+ Před zahájením tvorby byla vizuální podoba konceptu zpracována pro lepší představu finální aplikace. Bylo vytvořeno logo, které odráží sportovní téma aplikace. Použité barevné schéma se zaměřuje především na modrou (#5271ff) a světle fialovou (#dfe5ff)
+
+![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
+
+
 
 
