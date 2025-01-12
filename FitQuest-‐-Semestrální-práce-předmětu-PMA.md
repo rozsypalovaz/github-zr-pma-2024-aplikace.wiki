@@ -12,4 +12,5 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 
 1. Vývojové prostředí: Android Studio
 2. Programovací jazyky: Kotlin a Java
-3. Verzovací systém: GitHub a GitHub Desktop: Projekt byl spravován pomocí platformy GitHub, přičemž byl používán i nástroj GitHub Desktop
+3. Správa dat: Firebase Realtime Database
+4. Verzovací systém: GitHub a GitHub Desktop: Projekt byl spravován pomocí platformy GitHub, přičemž byl používán i nástroj GitHub Desktop
