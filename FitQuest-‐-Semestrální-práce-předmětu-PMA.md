@@ -9,11 +9,15 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 
 
 
+
 ***
 
 # Popis aplikace
 
+
 ## Funkcionality
+
+
 
 * Seznam výzev: Uživatelé mají přístup k přehlednému seznamu sportovních výzev.
 
