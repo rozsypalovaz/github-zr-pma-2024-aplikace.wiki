@@ -1,8 +1,6 @@
 # Úvod
 
-FitQuest je mobilní fitness aplikace navržená pro motivaci uživatelů ke sportu a zdravému životnímu stylu prostřednictvím výzev a úkolů.
-
-Aplikace je vyvíjena v programovacích jazycích Kotlin a Java a využívá cloudovou databázi Firebase pro ukládání uživatelských dat.
+FitQuest je mobilní fitness aplikace navržená pro motivaci uživatelů ke sportu a zdravému životnímu stylu prostřednictvím výzev a úkolů. Aplikace je vyvíjena v programovacích jazycích Kotlin a Java a využívá cloudovou databázi Firebase pro ukládání uživatelských dat.
 
 
 ## Původní záměr a realita
