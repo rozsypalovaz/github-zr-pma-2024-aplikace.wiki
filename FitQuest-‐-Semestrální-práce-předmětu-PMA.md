@@ -38,7 +38,7 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 
 ## Aktivity
 
-* ** MainActivity.kt**: Hlavní obrazovka aplikace s rozcestníkem.
+* **MainActivity.kt**: Hlavní obrazovka aplikace s rozcestníkem.
 
 * **LoginActivity.java**: Umožňuje uživatelům přihlášení pomocí e-mailu a hesla. Obsahuje pole pro zadání přihlašovacích údajů a tlačítko pro potvrzení.
 
@@ -60,7 +60,7 @@ Původním záměrem bylo vytvořit aplikaci, která bude fungovat na principu s
 
 ## Vizuální stránka
 
- Před zahájením tvorby byla vizuální podoba konceptu zpracována pro lepší představu finální aplikace. Bylo vytvořeno logo, které odráží sportovní téma aplikace. Použité barevné schéma se zaměřuje především na modrou (#5271ff) a světle fialovou (#dfe5ff)
+Před zahájením tvorby byla vizuální podoba konceptu zpracována pro lepší představu finální aplikace. Bylo vytvořeno logo, které odráží sportovní téma aplikace. Použité barevné schéma se zaměřuje především na modrou (#5271ff) a světle fialovou (#dfe5ff)
 
 Návrh vybraných stránek:
 ![image](https://github.com/user-attachments/assets/bfe2f464-b831-45c2-bae7-d4a6c1112298)
